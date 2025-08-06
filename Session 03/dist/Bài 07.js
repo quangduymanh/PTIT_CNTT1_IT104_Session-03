@@ -1,0 +1,16 @@
+"use strict";
+function removeDuplicateChars(input) {
+    let result = "";
+    let seen = new Set();
+    for (let char of input) {
+        if (!seen.has(char)) {
+            result += char;
+            seen.add(char);
+        }
+    }
+    return result;
+}
+let str1 = "banana";
+let str2 = "hello world";
+console.log(removeDuplicateChars(str1));
+console.log(removeDuplicateChars(str2));
